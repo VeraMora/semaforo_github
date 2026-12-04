@@ -1,0 +1,1670 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.4/respin/6000.4.12f1-6df48370b9ce' branch; Version is '6000.4.12f1 (3ca267ce8005) revision 3973735'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) Professional' Language: 'es' Physical Memory: 32473 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Alumno" at "2026-11-27T10:58:24.5835187Z"
+System  architecture: x64
+Process architecture: x64
+Date: 2026-11-27T10:58:24Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 22744, path: "C:/Program Files/Unity 6000.4.12f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.1+9fbee8e
+  Session Id:              6054caa35f9843a894a4a60c052f951e
+  Correlation Id:          fdbc760cc50b93e17ed8362bf69288df
+  External correlation Id: 596193487438254799
+  Machine Id:              gzBEEwCN2OVbrBRCqkOUGzsvtfw=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Alumno" (connect: 0.00s, validation: 0.00s, handshake: 0.05s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Alumno-notifications" at "2026-11-27T10:58:24.63609Z"
+[Licensing::Module] Licensing Background thread has ended after 0.05s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity 6000.4.12f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker0
+-projectPath
+C:/Users/Alumno/Desktop/semaforo3
+-logFile
+Logs/AssetImportWorker0.log
+-srvPort
+19212
+-licensingIpc
+LicenseClient-Alumno
+-force-d3d12
+-job-worker-count
+15
+-background-job-worker-count
+8
+-gc-helper-count
+1
+-name
+AssetImport
+Successfully changed project path to: C:/Users/Alumno/Desktop/semaforo3
+C:/Users/Alumno/Desktop/semaforo3
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [13472]  Target information:
+
+Player connection [13472]  * "[IP] 10.8.16.41 [Port] 0 [Flags] 2 [Guid] 3522188029 [EditorId] 3522188029 [Version] 1048832 [Id] WindowsEditor(7,A506-204-24) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [13472]  * "[IP] 172.29.16.1 [Port] 0 [Flags] 2 [Guid] 3522188029 [EditorId] 3522188029 [Version] 1048832 [Id] WindowsEditor(7,A506-204-24) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [13472]  * "[IP] 192.168.245.1 [Port] 0 [Flags] 2 [Guid] 3522188029 [EditorId] 3522188029 [Version] 1048832 [Id] WindowsEditor(7,A506-204-24) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [13472]  * "[IP] 192.168.203.1 [Port] 0 [Flags] 2 [Guid] 3522188029 [EditorId] 3522188029 [Version] 1048832 [Id] WindowsEditor(7,A506-204-24) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [13472]  * "[IP] 192.168.56.1 [Port] 0 [Flags] 2 [Guid] 3522188029 [EditorId] 3522188029 [Version] 1048832 [Id] WindowsEditor(7,A506-204-24) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [13472] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [13472] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 15
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 7.78 ms, found 5 plugins.
+Initialize engine version: 6000.4.12f1 (3ca267ce8005)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity 6000.4.12f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/Alumno/Desktop/semaforo3/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 4070 SUPER (ID=0x2783)
+    Vendor:          NVIDIA
+    VRAM:            11997 MB
+    App VRAM Budget: 11229 MB
+    Driver:          32.0.16.1062
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity 6000.4.12f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity 6000.4.12f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity 6000.4.12f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56848
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity 6000.4.12f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.002072 seconds.
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.805 seconds
+Domain Reload Profiling: 1522ms
+	BeginReloadAssembly (218ms)
+	RebuildCommonClasses (58ms)
+	RebuildNativeTypeToScriptingClass (27ms)
+	initialDomainReloadingComplete (94ms)
+	LoadAllAssembliesAndSetupDomain (316ms)
+		LoadAssemblies (212ms)
+		AnalyzeDomain (301ms)
+			TypeCache.Refresh (300ms)
+				TypeCache.ScanAssembly (280ms)
+	FinalizeReload (809ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (79ms)
+			BeforeProcessingInitializeOnLoad (178ms)
+			ProcessInitializeOnLoadAttributes (217ms)
+			ProcessInitializeOnLoadMethodAttributes (174ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 6872918123242-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+Assembly Assembly-CSharp-Editor-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-Editor-firstpass.dll not valid. Loading of assembly skipped.
+Assembly Assembly-CSharp-Editor.dll at Library/ScriptAssemblies/Assembly-CSharp-Editor.dll not valid. Loading of assembly skipped.
+Assembly Assembly-CSharp-firstpass.dll at Library/ScriptAssemblies/Assembly-CSharp-firstpass.dll not valid. Loading of assembly skipped.
+Assembly DocCodeExamples.dll at Library/ScriptAssemblies/DocCodeExamples.dll not valid. Loading of assembly skipped.
+Assembly TestNewCustomAssembly.dll at Library/ScriptAssemblies/TestNewCustomAssembly.dll not valid. Loading of assembly skipped.
+Assembly Unity.2D.Animation.EditorTests.dll at Library/ScriptAssemblies/Unity.2D.Animation.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.2D.Aseprite.EditorTests.dll at Library/ScriptAssemblies/Unity.2D.Aseprite.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.2D.Common.EditorTests.dll at Library/ScriptAssemblies/Unity.2D.Common.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.2D.Psdimporter.EditorTests.dll at Library/ScriptAssemblies/Unity.2D.Psdimporter.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.2D.Sprite.Package.EditorTests.dll at Library/ScriptAssemblies/Unity.2D.Sprite.Package.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.2D.SpriteShape.EditorTests.dll at Library/ScriptAssemblies/Unity.2D.SpriteShape.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.2D.Tilemap.Package.EditorTests.dll at Library/ScriptAssemblies/Unity.2D.Tilemap.Package.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.BurstCompatibilityGen.dll at Library/ScriptAssemblies/Unity.Collections.BurstCompatibilityGen.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.DocCodeSamples.dll at Library/ScriptAssemblies/Unity.Collections.DocCodeSamples.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.PerformanceTests.dll at Library/ScriptAssemblies/Unity.Collections.PerformanceTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.Tests.dll at Library/ScriptAssemblies/Unity.Collections.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Collections.Tests.Playmode.dll at Library/ScriptAssemblies/Unity.Collections.Tests.Playmode.dll not valid. Loading of assembly skipped.
+Assembly Unity.InputSystem.IntegrationTests.dll at Library/ScriptAssemblies/Unity.InputSystem.IntegrationTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Mathematics.Tests.dll at Library/ScriptAssemblies/Unity.Mathematics.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Editor.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Multiplayer.Center.Tests.dll at Library/ScriptAssemblies/Unity.Multiplayer.Center.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Nuget.Mono-Cecil.dll at Library/ScriptAssemblies/Unity.Nuget.Mono-Cecil.dll not valid. Loading of assembly skipped.
+Assembly Unity.PathTracing.Editor.Tests.dll at Library/ScriptAssemblies/Unity.PathTracing.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.PathTracing.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.PathTracing.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Core.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Core.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Core.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Core.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Config.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Config.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Editor.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.RenderPipelines.Universal.Runtime.Tests.dll at Library/ScriptAssemblies/Unity.RenderPipelines.Universal.Runtime.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.Searcher.EditorTests.dll at Library/ScriptAssemblies/Unity.Searcher.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly Unity.ShaderGraph.Editor.Tests.dll at Library/ScriptAssemblies/Unity.ShaderGraph.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Editor.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.TextMeshPro.Tests.dll at Library/ScriptAssemblies/Unity.TextMeshPro.Tests.dll not valid. Loading of assembly skipped.
+Assembly Unity.UnifiedRayTracing.Editor.Tests.dll at Library/ScriptAssemblies/Unity.UnifiedRayTracing.Editor.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.Common.Tests.dll at Library/ScriptAssemblies/UnityEditor.UI.Common.Tests.dll not valid. Loading of assembly skipped.
+Assembly UnityEditor.UI.EditorTests.dll at Library/ScriptAssemblies/UnityEditor.UI.EditorTests.dll not valid. Loading of assembly skipped.
+Assembly UnityEngine.UI.Tests.dll at Library/ScriptAssemblies/UnityEngine.UI.Tests.dll not valid. Loading of assembly skipped.
+Refreshing native plugins compatible for Editor in 4.05 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Refreshing native plugins compatible for Editor in 2.53 ms, found 5 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  1.284 seconds
+Domain Reload Profiling: 11524ms
+	BeginReloadAssembly (274ms)
+		DisableScriptedObjects (9ms)
+		CreateAndSetChildDomain (42ms)
+	RebuildCommonClasses (56ms)
+	RebuildNativeTypeToScriptingClass (20ms)
+	initialDomainReloadingComplete (102ms)
+	LoadAllAssembliesAndSetupDomain (9786ms)
+		LoadAssemblies (581ms)
+		AnalyzeDomain (9353ms)
+			TypeCache.Refresh (9212ms)
+				TypeCache.ScanAssembly (9187ms)
+			BuildScriptInfoCaches (122ms)
+			ResolveRequiredComponents (16ms)
+	FinalizeReload (1285ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (242ms)
+			ProcessInitializeOnLoadAttributes (553ms)
+			ProcessInitializeOnLoadMethodAttributes (207ms)
+			AfterProcessingInitializeOnLoad (8ms)
+		AwakeInstancesAfterBackupRestoration (10ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.06 seconds
+Refreshing native plugins compatible for Editor in 4.13 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7268 unused Assets / (5.1 MB). Loaded Objects now: 8108.
+Memory consumption went from 168.6 MB to 163.5 MB.
+Total: 11.595800 ms (FindLiveObjects: 1.621100 ms CreateObjectMapping: 0.635500 ms MarkObjects: 6.776700 ms  DeleteObjects: 2.559500 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 870.773334 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMP_SDF.shader
+  importAddress: Guid(68e6db2ebdc24f95958faec2be5558d6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Shaders/TMP_SDF.shader using Guid(68e6db2ebdc24f95958faec2be5558d6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'fd99301f18a03b096d7d6db82beecb30') in 0.2435294 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c91d65ef789f4fafe1228c873cabd2b5 DependenciesID=d9db5375602675c926a97c787abe8792 StaticDependenciesID=02f2f145754d21c99257be40712f4a63 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Blue/button_round_border.svg
+  importAddress: Guid(a710e5f9e92f8db42b2157bf796ddcfe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Blue/button_round_border.svg using Guid(a710e5f9e92f8db42b2157bf796ddcfe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'cb5f6966db3ddb0292124b51f1f7d414') in 0.06593 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=35095231eab40254bcb7aa3d281a6597 DependenciesID=c9b852c422a122c548f52940cd83183f StaticDependenciesID=9e46d2ed82f9dda2fc778f1e29bea69d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat
+  importAddress: Guid(79459efec17a4d00a321bdcc27bbc385) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Outline.mat using Guid(79459efec17a4d00a321bdcc27bbc385) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0727d5ce97880a6c85287de11b1bc02f') in 0.0410857 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=40dcf25dc36a6530e32a6f05c8a98c51 DependenciesID=605ea2213ca3bb1f4d99fd6bc5e55f86 StaticDependenciesID=f2f0736f3a5db41089dc2de22e52e727 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Blue/arrow_basic_e_small.svg
+  importAddress: Guid(f723395052329134586d894d393ca1d3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Blue/arrow_basic_e_small.svg using Guid(f723395052329134586d894d393ca1d3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '2055f1595530a6524367b3dfe3f7608d') in 0.0609752 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f5ae44bb4740a85089f2047909ade14c DependenciesID=d4e7eaa85914ca1ba78fe508d3097681 StaticDependenciesID=613f5b4bc2ec0d55ed2ca9b2598849d5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Sample.png
+  importAddress: Guid(db539860bf09ce645a33cbc95b8a5fcb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Sample.png using Guid(db539860bf09ce645a33cbc95b8a5fcb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f2c3f49b3fe7afeb63c17b76e03cb751') in 0.0858805 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=109cf8ab600e9509888d35eb4546b1b0 DependenciesID=75ac367e5128a2022cc01cafc92d5886 StaticDependenciesID=6884f731bf3974f101646664c0aae5c0 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Blue/button_round_line.svg
+  importAddress: Guid(4be4eff59efbc2a4d9ec228853631420) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Blue/button_round_line.svg using Guid(4be4eff59efbc2a4d9ec228853631420) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'cdcfdf373592147fe7ddfbf941a72e01') in 0.0162916 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=012ebcf356365d46473d7310090af861 DependenciesID=63dab89bc4a48f17b718edbd2df0f065 StaticDependenciesID=9f844e7208148ab01e3a3ad1e16db27b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Blue/arrow_basic_n.svg
+  importAddress: Guid(ea62b04f92634d54b8ed972ec97843eb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Blue/arrow_basic_n.svg using Guid(ea62b04f92634d54b8ed972ec97843eb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b9f062a9d48ded5cd8839a548271a3f8') in 0.0186664 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f44fbcc31b3b28ad27702e2dcdb815ca DependenciesID=fe329c12fb95b65f1346bb7333df48bf StaticDependenciesID=b4d67914a808245f326d72fc5a34074c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Font/Kenney Future Narrow.ttf
+  importAddress: Guid(2e2bf82027cccfd499084e747915da7e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Font/Kenney Future Narrow.ttf using Guid(2e2bf82027cccfd499084e747915da7e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ded956ccf78a8bc469b0c1fb421de72a') in 0.0251121 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=71230d558691b65908253718175c8834 DependenciesID=cff9867b857d726d51342a2d2f3b5f20 StaticDependenciesID=25e474e14e61a60c0340bae6f2e0b328 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader
+  importAddress: Guid(a02a7d8c237544f1962732b55a9aebf1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader using Guid(a02a7d8c237544f1962732b55a9aebf1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'fd4f9452992a07b60a8afcf9837c15f6') in 0.0265286 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4afb241a85fb32fde5ed8921ab002da7 DependenciesID=dba8babbb889a01ab1b10b9516bbd1c6 StaticDependenciesID=0cd9ea97f68392fe6cbce5de52c408ad 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Visit Kenney.url
+  importAddress: Guid(330cbcd1590e3224aa672b74cc217b68) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Visit Kenney.url using Guid(330cbcd1590e3224aa672b74cc217b68) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f5babc8c95de15ffa503b5d6ad00ab35') in 0.0322565 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e42a049a3bcd18dac212876dbeeacb0b DependenciesID=cb4a038f31eac418c4a95a75e0b636cc StaticDependenciesID=4322f8d7c733b7727d72c3596156621d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/License.txt
+  importAddress: Guid(8bd25c19ec4ee9b4aa5bf2aa1ff137b8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/License.txt using Guid(8bd25c19ec4ee9b4aa5bf2aa1ff137b8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '12ea6b2d9dc0e1db7df5a4289c50b49e') in 0.0192064 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6aa88b0138d6d2743be4f6e4f0c9ecd7 DependenciesID=a907eaf814464c53f3f374e1012dc74a StaticDependenciesID=acdd73888355b3c22f32598518cb6def 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Sounds/switch-b.ogg
+  importAddress: Guid(e400b072ff7e2e04a88ab7efba948b6e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Sounds/switch-b.ogg using Guid(e400b072ff7e2e04a88ab7efba948b6e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '62742309db14854b1aa7f83c2a3788bd') in 0.0410166 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c818ebeeaf9ac062f78ab0ae5993ded1 DependenciesID=1587b64f5161e2ab8c96c9be179e2361 StaticDependenciesID=b99d442d8a2feb6decfbe22f9cec682d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Blue/button_rectangle_depth_flat.svg
+  importAddress: Guid(9e0abdf766749bc47b102cd5f5deab78) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Blue/button_rectangle_depth_flat.svg using Guid(9e0abdf766749bc47b102cd5f5deab78) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4f3221e86e88dcbf69326625134589c4') in 0.0157875 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5b7a2cbea8daece0d638d3228dcd4d53 DependenciesID=0ecefb35b36f7e188fda501cdb0cb7ef StaticDependenciesID=fc6ada280b86b0344a4b9379ddbb8957 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Blue/arrow_decorative_s_small.svg
+  importAddress: Guid(dd85847c32dd97a45a51407ac2f4b5e6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Blue/arrow_decorative_s_small.svg using Guid(dd85847c32dd97a45a51407ac2f4b5e6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '118c8848c7ff6dd9e8dc3d8b4c08bb72') in 0.0203199 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=04989b30df62e19b84fdbb19f6281128 DependenciesID=0520a75a711ca91b60809a5919777161 StaticDependenciesID=95226ae42062cce89686efb8522ae234 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Blue/arrow_decorative_w_small.svg
+  importAddress: Guid(90f1b157e273fc546b9083fb50141f17) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Blue/arrow_decorative_w_small.svg using Guid(90f1b157e273fc546b9083fb50141f17) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '46739ef05f7c533a8eabc3dc80b1ccf3') in 0.0157833 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=73c0b231fafa06557e3c21d8d3ad1051 DependenciesID=21dec8deff3cd823a4d2276041481739 StaticDependenciesID=1bffb4d30289e014c1d7f735507534ee 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Blue/icon_checkmark.svg
+  importAddress: Guid(063dec28ed957cb4eb8f79969606faee) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Blue/icon_checkmark.svg using Guid(063dec28ed957cb4eb8f79969606faee) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ebfbdffbaebf1356d832b313a8c5ea16') in 0.0184819 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3872b001b108dfc241b7eada33d4f306 DependenciesID=eb0bb1bee5459b795517b6eac026370f StaticDependenciesID=4c1c649efac312597406eed4206d051e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Blue/slide_horizontal_color_section.svg
+  importAddress: Guid(13db1d20456244e4996dae483941c7ce) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Blue/slide_horizontal_color_section.svg using Guid(13db1d20456244e4996dae483941c7ce) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd041850731e32161f24d56d02ce4e750') in 0.0206412 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dcfe51d93839afaad21ed096f8b67408 DependenciesID=de65890ee57b51ab28d65f47c84d24f6 StaticDependenciesID=831dce65f4d03a1835d620529cd1ee94 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Blue/icon_outline_square.svg
+  importAddress: Guid(18f9cfaa18c30354f9098cff41387070) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Blue/icon_outline_square.svg using Guid(18f9cfaa18c30354f9098cff41387070) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4957c023eac67699ecd5e9a7b8455fcc') in 0.0276878 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=32c1727bc6f5caed8caec92299c2d9a8 DependenciesID=2b3aef7d58e3913a43b0a9aa3039cdc6 StaticDependenciesID=fed0ddb58a83fd03c2529f90d57dd183 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt
+  importAddress: Guid(6e59c59b81ab47f9b6ec5781fa725d2c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt using Guid(6e59c59b81ab47f9b6ec5781fa725d2c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5d2c2b4d97599e03fbb527093c946f67') in 0.0147248 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f5884d89a7b997a157b9831a2a13e317 DependenciesID=6a2f663f61d50380090220a35058d61a StaticDependenciesID=7649750a4598ec734fc3c768683475c9 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Settings/Scenes/URP2DSceneTemplate.unity
+  importAddress: Guid(2cda990e2423bbf4892e6590ba056729) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Settings/Scenes/URP2DSceneTemplate.unity using Guid(2cda990e2423bbf4892e6590ba056729) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '43d66fd812e3f207b9e029141206c0d4') in 0.0154693 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9570c7f2761736347a40449ce53ae119 DependenciesID=72b3b7b00eca09804c68e575e95afec0 StaticDependenciesID=d7cb73ec8ba78d14e7595f85be6fa845 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Blue/slide_vertical_color_section_wide.svg
+  importAddress: Guid(87a52a993a79c3e4786c2bc0d78e6e98) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Blue/slide_vertical_color_section_wide.svg using Guid(87a52a993a79c3e4786c2bc0d78e6e98) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0eb3ba2a3e2f7af2c7f33bc9b8cf91f5') in 0.0174409 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=730437b41c6dc14988f9a10911b4ab04 DependenciesID=73fe55faf782862c4a7d7ed19f30420d StaticDependenciesID=d3816d1144b3c4ec4b58381c7d579f93 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Blue/arrow_basic_w_small.svg
+  importAddress: Guid(c65373d137fef8143b56a9fa357dc169) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Blue/arrow_basic_w_small.svg using Guid(c65373d137fef8143b56a9fa357dc169) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'caed5ea26ebdf7755bbe13593455eb41') in 0.0186009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fe936060908d3c185afe2527f29b3143 DependenciesID=060e1c5754879a549d74891fa7f6301d StaticDependenciesID=f51f4550fa4bc6d290e8178e7af57b4a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/DefaultVolumeProfile.asset
+  importAddress: Guid(3f9215ea0144899419cfbc0957140d3f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/DefaultVolumeProfile.asset using Guid(3f9215ea0144899419cfbc0957140d3f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (Import Result ID: 'add8101821eb98b805cf48bc791f5125') in 0.0195103 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=69fe006145016d29bb327cea1225d966 DependenciesID=69b6349443b879dbcd9c158491f7b322 StaticDependenciesID=a511e5e42bd30da7022e49f273a29f52 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Blue/button_rectangle_depth_border.svg
+  importAddress: Guid(4c070e5310f64b94889c6634d1a760e6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Blue/button_rectangle_depth_border.svg using Guid(4c070e5310f64b94889c6634d1a760e6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e73e649b86d5e891a4696266767b7169') in 0.0300208 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cb204d9773d6739e73639da290bf163c DependenciesID=c8cbc56bd43bdf9c2d7491ed7839e52d StaticDependenciesID=f7668f2339bc2cdcec3b637254088c14 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Blue/button_square_line.svg
+  importAddress: Guid(fc3c5a4abfe4b2e4ea0a9f1c558b6458) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Blue/button_square_line.svg using Guid(fc3c5a4abfe4b2e4ea0a9f1c558b6458) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c112cd13cbd9d125059a1e4040d17001') in 0.017701 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=43c944b18bd214ed52eb25b69c25bda0 DependenciesID=bb9fcffc3bb17abc1e69c6315be493ac StaticDependenciesID=01b3521f3ff88d59bfd12ebd682b70a1 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000043 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Blue/button_square_gloss.svg
+  importAddress: Guid(be9e5d8c0f3534b40943d58b5e6bd7fc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Blue/button_square_gloss.svg using Guid(be9e5d8c0f3534b40943d58b5e6bd7fc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'bd1c836f0c435a35daa0046a1caeeb54') in 0.019479 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8ac6c368aa589051dfc85ad21575ee61 DependenciesID=a314d7a1e49d3c79d52055d064b4b867 StaticDependenciesID=9e6092dea0899f8c4e3edfdfc144555f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Blue/button_rectangle_border.svg
+  importAddress: Guid(60ed295ae4fb5304a94ef4b5259afdba) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Blue/button_rectangle_border.svg using Guid(60ed295ae4fb5304a94ef4b5259afdba) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'b41b0d4482944b3252dbae1093a76417') in 0.0213347 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b9b0272ef761ea7bbcbca7e1d99db943 DependenciesID=ca878016134d8dd4359b62d0afb2d77d StaticDependenciesID=73449144322ec20e4da0a5d930244af5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset
+  importAddress: Guid(2e498d1c8094910479dc3e1b768306a4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset using Guid(2e498d1c8094910479dc3e1b768306a4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8ffcd94f2f0b15c74418b5a45d2a3272') in 0.0462614 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f4b8fcdfcf1e31c9ddd546677bb16154 DependenciesID=edf6f769862fa712861445a95d4b60f7 StaticDependenciesID=8517010cdcf415fd45c6afe5df9513bc 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 5
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.266750 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Extra/divider_edges.svg
+  importAddress: Guid(f310ed572f513854296e68726b7ee97e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Extra/divider_edges.svg using Guid(f310ed572f513854296e68726b7ee97e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '939f89593814af5645f4f7f20255b666') in 0.0250764 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8a2d5481c641689a74382afac68c5d56 DependenciesID=23045f2ab8e807479235eec296c7b3fe StaticDependenciesID=6295e7b81aca1cbe8586ee8a4e571279 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Green/button_square_border.svg
+  importAddress: Guid(a1c3e5633acf792478817eb1239ee13a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Green/button_square_border.svg using Guid(a1c3e5633acf792478817eb1239ee13a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '23deac58b2af9ee97affffdef116ed27') in 0.0185949 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=238ad2eeeea5988b96e7f1067dee4e6d DependenciesID=fd8e8840c972e309d5ac2beafff03de3 StaticDependenciesID=ef1cafd8cbc8799aa5e2a474c242409f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Green/slide_vertical_grey.svg
+  importAddress: Guid(1bbde2fe48bab8548881dfc156da4695) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Green/slide_vertical_grey.svg using Guid(1bbde2fe48bab8548881dfc156da4695) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '416d150079fa95be79976ccc128d8591') in 0.0159874 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cbcb47bf5741d5a9f5a51ec4d6743701 DependenciesID=bc447c2e897b2a34764ceca57d3bb8a3 StaticDependenciesID=08e174c7f296649ffbdd4eda550025a1 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Green/arrow_decorative_e.svg
+  importAddress: Guid(b68ad5923561c244d8e66c8b6d6eeab3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Green/arrow_decorative_e.svg using Guid(b68ad5923561c244d8e66c8b6d6eeab3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f6720ed86f54dcb46526555ac338306d') in 0.0225401 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a711c323eaeca18c2a84387f614e65d4 DependenciesID=57ac389a843d3a17df5adb0d3f2c0952 StaticDependenciesID=1fe70e6587f4e73e6836e1a35a7ebf0b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Green/check_square_color.svg
+  importAddress: Guid(9185d160fb6692646a39d01c538da2b7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Green/check_square_color.svg using Guid(9185d160fb6692646a39d01c538da2b7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c8b62331045d1299a2d6740ed3eebad1') in 0.0229186 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2a79036b465893a1946526142d0768f4 DependenciesID=f2261ad18407ccc5236ea61bfeb10d96 StaticDependenciesID=70209648f614c651bea51d5c6ae1cf4f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Green/icon_outline_square.svg
+  importAddress: Guid(94072fce4e4ee08439f0429f5b4ec62f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Green/icon_outline_square.svg using Guid(94072fce4e4ee08439f0429f5b4ec62f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '40d53f2bcaa26929f832879b3a81daa6') in 0.0166644 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8c9ce3b76a8512b012b6f68ff32c45cc DependenciesID=437fc5dc30900312b5d6142e6e23b232 StaticDependenciesID=bedd37eb90b992be723fc07c73f5a231 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Green/button_round_border.svg
+  importAddress: Guid(18103668dd1206e4087ca6bf74b643bb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Green/button_round_border.svg using Guid(18103668dd1206e4087ca6bf74b643bb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c3cede3493e88ba942220479baf7444e') in 0.0184519 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f91ab511faeae094507c84959391852f DependenciesID=57412db64807131dac950309587d3016 StaticDependenciesID=4ceae0c50f5faa10b655fd2502662c57 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Extra/icon_arrow_up_outline.svg
+  importAddress: Guid(bcca27b8482bc8d42bec485e5e239e83) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Extra/icon_arrow_up_outline.svg using Guid(bcca27b8482bc8d42bec485e5e239e83) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '25592df8b9453062b21409659c58f902') in 0.01633 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=75c63be2227a73247234dd9a4fc3f5e2 DependenciesID=915981ff8c07f8eb51acb9877c332b96 StaticDependenciesID=e7248d8693ecfc0d0a379f1261818cb3 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Green/check_round_grey.svg
+  importAddress: Guid(04edef98cf2c86541adcc392849a9fe2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Green/check_round_grey.svg using Guid(04edef98cf2c86541adcc392849a9fe2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5022be0b4844672707b9aa278276944f') in 0.0183564 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=92d4e5e4a490195fbb91bc264f42074c DependenciesID=5ee3b157b2206ef81c3ab11dd8d7ab58 StaticDependenciesID=c46d9229b5015f3d6c280e9da7d94163 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Green/arrow_decorative_e_small.svg
+  importAddress: Guid(48bd9ad9a26509344befef0d9c58da0b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Green/arrow_decorative_e_small.svg using Guid(48bd9ad9a26509344befef0d9c58da0b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f9f8571df9637784cf29190c7ac1eccf') in 0.0388203 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8b4be8ee5567b206827ddaa68740662b DependenciesID=bcd4ecae94c314c2f55fed5c96d94b17 StaticDependenciesID=9b909b2e428d4a5a2ef67af8ef3869ca 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Green/star.svg
+  importAddress: Guid(0e53e8d5d91543b4d8d63ce7bef2afc3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Green/star.svg using Guid(0e53e8d5d91543b4d8d63ce7bef2afc3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ff398f4faaddc3a4391e525e0e52898d') in 0.0257833 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=403b465ae5ab1b7ede5bd3519ea4aa93 DependenciesID=f11cf8c40a2ced8e420a0730860ea757 StaticDependenciesID=022b7000aec92407db434cb473fc4ba6 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Extra/input_outline_square.svg
+  importAddress: Guid(98349921c2f342d4d8ec4f228263d9fe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Extra/input_outline_square.svg using Guid(98349921c2f342d4d8ec4f228263d9fe) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '02156531e02d6cf7545aaa8fd343498d') in 0.017744 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=89f31edacae72c2c58d3eb1f1d23200d DependenciesID=5aa9291c1b4f07902007e20d7b95efc9 StaticDependenciesID=d52607186bdcb2830da8bac545269f5e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Green/button_round_depth_line.svg
+  importAddress: Guid(3efb77875af48b9459cae98c6fe6fc6b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Green/button_round_depth_line.svg using Guid(3efb77875af48b9459cae98c6fe6fc6b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '296ab7b8d38bad8b3c57476be2b83f29') in 0.0267873 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2e247260dc4e5cbf24dad066340527dc DependenciesID=69951b6e76a8c67e0ea011091a03cec0 StaticDependenciesID=0e38eef48ed956cd335c6bd149773ac3 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.269920 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Grey/arrow_basic_e_small.svg
+  importAddress: Guid(e0060b0bed06b114e855ca49dcb44e71) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Grey/arrow_basic_e_small.svg using Guid(e0060b0bed06b114e855ca49dcb44e71) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ab7ce8d99c543d7e5ae5fccbf964bdd0') in 0.021462 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4b676462ad5f855de4230e3e2196b7d9 DependenciesID=62560cfdbf09419d50bf351da890081e StaticDependenciesID=36f69058f4ab3c605240d72e33cba613 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Red/arrow_decorative_n.svg
+  importAddress: Guid(036103da556d6184fb901b23dc2d9944) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Red/arrow_decorative_n.svg using Guid(036103da556d6184fb901b23dc2d9944) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd3bc686945f12300cf98e18ad74fc2c6') in 0.0184425 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e8d54360111faca5c60f983581ce4d5e DependenciesID=910e845e2cea45d180d69e22fd8ea8c9 StaticDependenciesID=3f380f52d53dbd75c6d82fefc449f62f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Grey/icon_outline_checkmark.svg
+  importAddress: Guid(301cb54963dd9874bbe5ad53c13cc88f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Grey/icon_outline_checkmark.svg using Guid(301cb54963dd9874bbe5ad53c13cc88f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd778ccd69433e18863c578b3bc5972ab') in 0.0314419 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d007d043ae646f78077099f0ad1a0c88 DependenciesID=38ebc0d72644e7cd00b6030be4572d29 StaticDependenciesID=54782867c43f4055eb3840226ad65a76 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Red/check_square_color.svg
+  importAddress: Guid(c7a03c4207ee28e41b3d3e8001a2add9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Red/check_square_color.svg using Guid(c7a03c4207ee28e41b3d3e8001a2add9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0dfe09103c212be797617134f39b5aed') in 0.0311053 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b26fa4e7e24c1c96b24072ee43f48b88 DependenciesID=35ac04d80f51ecf1b9d8ef2519ee4ad8 StaticDependenciesID=d33b99e23680780ab827f9fc92382588 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Grey/button_rectangle_flat.svg
+  importAddress: Guid(098b17a5097881c4c80b2014e6172f05) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Grey/button_rectangle_flat.svg using Guid(098b17a5097881c4c80b2014e6172f05) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd430a70043b365dcfbd427f661f7faac') in 0.0228766 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7313e45cfb050cf7576d0b2a3f3e86f6 DependenciesID=a4b0250c2a5a8707427094bc8f72dde8 StaticDependenciesID=ca094aff1081c69cb8df285d6a8ae5fb 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Grey/check_square_grey.svg
+  importAddress: Guid(bc2a3c5e316022f4ab6c63e8309fbeea) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Grey/check_square_grey.svg using Guid(bc2a3c5e316022f4ab6c63e8309fbeea) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a1d729a2da8ab5e0b7d9092c18340b07') in 0.0185741 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=afaf94bfbbea39ea64e2d32b377b8d2d DependenciesID=06c76f2347b2b8c7ad6c4192b0f4fd48 StaticDependenciesID=fde4f4ba98bededa9258ec8cae42005d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Grey/slide_vertical_grey_section_wide.svg
+  importAddress: Guid(686d66f39c02a8a4690a1306cc956729) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Grey/slide_vertical_grey_section_wide.svg using Guid(686d66f39c02a8a4690a1306cc956729) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'affb437e57254aca7f8c04e2bf4a0dfc') in 0.0129258 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5a1baae7f304f32d453a62243afdf935 DependenciesID=a7eff6616f96ec5e6cabd66530c9fb0b StaticDependenciesID=615f9a69ea6c1d15bff22c29da589f76 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Red/button_square_depth_border.svg
+  importAddress: Guid(06f9d7292c32cfc40a5b04624ae62f18) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Red/button_square_depth_border.svg using Guid(06f9d7292c32cfc40a5b04624ae62f18) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'da2983eb9688f6d721addcc93eb70d7e') in 0.0185039 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=94ee9957be51988df871e00a4fe0d83d DependenciesID=3185bb5e37e33eb1aac884ec0455ae91 StaticDependenciesID=8a9336c56c88c2bcde0ad1d3df8f53d7 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Red/icon_cross.svg
+  importAddress: Guid(5a34fcd020c8c4049829bc1d67af8acd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Red/icon_cross.svg using Guid(5a34fcd020c8c4049829bc1d67af8acd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd57bc2c1e395c2f2e4768cebad4a96b8') in 0.0587558 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cf37e44d4dbaf61837e453d14ddb0789 DependenciesID=f44124d6a6642b7177d3134748c793e5 StaticDependenciesID=90a894be0bbc96c8672ac4fcdbcdbf9e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Red/arrow_basic_w.svg
+  importAddress: Guid(030b660ade80863459772158e828c18b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Red/arrow_basic_w.svg using Guid(030b660ade80863459772158e828c18b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '47ec3327d636018919ff93daac5f2dc5') in 0.3178883 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fa0b5a9cea6b21b40ab15d9989cf3741 DependenciesID=d30a78a6aca079f450b56f08715f540b StaticDependenciesID=5b420e6d03058998df37e367001b1675 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Grey/slide_vertical_color.svg
+  importAddress: Guid(2edba45e4acea8247a767e1878f7711c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Grey/slide_vertical_color.svg using Guid(2edba45e4acea8247a767e1878f7711c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'abdfff5a628d46af40d5f189e865f17a') in 0.0292856 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b0984314c94e60df900ba94b740755ce DependenciesID=9dd3485be4298704aa09d7a697fd05c4 StaticDependenciesID=cec81fa24a2f1198bcfc76e0918de830 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Grey/icon_outline_circle.svg
+  importAddress: Guid(35d775462669a45439d59f671b0f3892) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Grey/icon_outline_circle.svg using Guid(35d775462669a45439d59f671b0f3892) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '86a7c909b0b6119dd451ec08f8d3925b') in 0.0259362 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=75ca6212df496accc5ccf402e81f6a72 DependenciesID=c43a3a62425aefb7d0b04061eac1910e StaticDependenciesID=ca4fb8dfe53963c2321f12b557acfa55 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Yellow/button_square_depth_border.svg
+  importAddress: Guid(ad3dbc7ec82e96e4b8e3bb05191a4a0c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Yellow/button_square_depth_border.svg using Guid(ad3dbc7ec82e96e4b8e3bb05191a4a0c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ae1b3b2fc53ae5c0c76375865f2bf0bf') in 0.017438 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=67eac3ce10cc45831f6a557a3a00cf37 DependenciesID=ca1b3c00dddc74e21f69bcb2fd06fc70 StaticDependenciesID=7a10d02ae3bca8aab72e37392e7e5b70 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Yellow/arrow_basic_e_small.svg
+  importAddress: Guid(42438d23bdbb7e24aa70bff4566482ce) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Yellow/arrow_basic_e_small.svg using Guid(42438d23bdbb7e24aa70bff4566482ce) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '92cc32e0541aeb490c473cf124be60ec') in 0.0286654 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2f925ba9768dd83e7c99d13b7320c0dc DependenciesID=94a606d7dcc53aaff0e9eb828c32b265 StaticDependenciesID=b4557fc0fcfb5c2513fc8eba48eb124a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Red/slide_vertical_color_section.svg
+  importAddress: Guid(32f4ab6597c8ee343acc92195ccdafab) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Red/slide_vertical_color_section.svg using Guid(32f4ab6597c8ee343acc92195ccdafab) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '74ce8a837669200c392df8df0ccbce97') in 0.0238929 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4d04341d29c29c8151ba253922b5a4bd DependenciesID=aef8aa6176d30e70f1ad754d482ed871 StaticDependenciesID=915d222b4676a9c799add154571e2bee 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Yellow/icon_square.svg
+  importAddress: Guid(d13c08da93abfc34c991b8a5ae7534dd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Yellow/icon_square.svg using Guid(d13c08da93abfc34c991b8a5ae7534dd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '30549fd14f391c0ae72e5b7acda0543f') in 0.0171966 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ebecf65d0e32c8461f3e9ee050e14e44 DependenciesID=f49793874eab0a2c63fca2c3fd9afedf StaticDependenciesID=86332277c292a9a555d0e5670e959581 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Red/slide_vertical_color_section_wide.svg
+  importAddress: Guid(946f09ecfc7ffa04fa32b01c25a09b36) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Red/slide_vertical_color_section_wide.svg using Guid(946f09ecfc7ffa04fa32b01c25a09b36) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7f0374ab3453bb8097dffc7274ef814c') in 0.0176956 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=88e1e88907a709224961901d55bc59ef DependenciesID=a9282253ffd58a5c5d88f4d1d1e5bc12 StaticDependenciesID=42a19c1a0d18df36c87561c2a1a9fa5b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Yellow/arrow_decorative_w.svg
+  importAddress: Guid(234c76d76897df344b7622cc2c8fdc03) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Yellow/arrow_decorative_w.svg using Guid(234c76d76897df344b7622cc2c8fdc03) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '541612e3a2e6120a7a73b817924b0657') in 0.0171716 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=63fdea5f94008c130316d17d9f13c93e DependenciesID=a0832af45869d9748ba836066fd8f8cd StaticDependenciesID=66d34bd05604b542eb69fb1d1dcb2ba9 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Red/star.svg
+  importAddress: Guid(3cca31185a053e24493e65cbde02a66d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Red/star.svg using Guid(3cca31185a053e24493e65cbde02a66d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e23871a33a2f8abbe356081ff0269806') in 0.0233271 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7ac82630585dcf2b1596f74c920ec63a DependenciesID=3e397f6a311ed2786dc964ab42bc0755 StaticDependenciesID=a45d2e7a05a4a35b559f564175456700 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Yellow/button_rectangle_depth_gradient.svg
+  importAddress: Guid(d8df5974b90c1ab4b98d67d0a1474197) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Yellow/button_rectangle_depth_gradient.svg using Guid(d8df5974b90c1ab4b98d67d0a1474197) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6b35cacc31b933fcf8fbbc30860e5768') in 0.0243539 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=03ddbc331e6db7a9405dc96525bb474d DependenciesID=a1f381dc0c764c06923ddb7f33cdad68 StaticDependenciesID=70c48f6694a1422424e2188de3098cf9 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Yellow/arrow_decorative_n_small.svg
+  importAddress: Guid(cec88b46fe9b84543831f563f5a62856) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Yellow/arrow_decorative_n_small.svg using Guid(cec88b46fe9b84543831f563f5a62856) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '634fc1ceac2e843518beca52cbb8d799') in 0.0229773 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=719ef0fc7560d7cb6ec0f6a07e29e1e8 DependenciesID=7b54cfdb6f4ec68083ba8aa1d1c8d5ca StaticDependenciesID=2ab84b53629724cecd1494cf10c3b794 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000017 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Red/icon_outline_cross.svg
+  importAddress: Guid(0a5291bd5e9fae84e8ac673e4adf8c3a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Red/icon_outline_cross.svg using Guid(0a5291bd5e9fae84e8ac673e4adf8c3a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7e46e0e928f63f8c26e3aa6367c9e80e') in 0.0193843 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8574cd9686bb6fa81e494d7580ed22d4 DependenciesID=84db0a373c84c114307be217cbcb5201 StaticDependenciesID=00b4cd7fd7972203d474886e6a14bea5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Yellow/slide_horizontal_color.svg
+  importAddress: Guid(76ebcbb7263859643abd40cac86fa880) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Yellow/slide_horizontal_color.svg using Guid(76ebcbb7263859643abd40cac86fa880) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1e15ea3ebcc30a252433d9023a7cd7b5') in 0.0310766 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7764c86a60c6700be1a1386a26a1df13 DependenciesID=9ac1d402e7077b7961bd649d62370e76 StaticDependenciesID=e424682334efa42bdcd22f16c91d7331 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Red/slide_vertical_grey.svg
+  importAddress: Guid(291e848da4414f24491978ff51ea8fa8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Red/slide_vertical_grey.svg using Guid(291e848da4414f24491978ff51ea8fa8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '817cf4db96c82c8d880a3cb0f35fad48') in 0.0304677 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=16228a98d6bd505d2da85a4b90ea9392 DependenciesID=d9f7b1d208ee095276233b761012ebcb StaticDependenciesID=ca310fc1b92f3db516c6882aafb66b11 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Grey/button_round_border.svg
+  importAddress: Guid(48e35d8224548064abe6600831f0c1cf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Grey/button_round_border.svg using Guid(48e35d8224548064abe6600831f0c1cf) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '63ff9ce557f298d85eb7c5bdf23d9797') in 0.0219044 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=22ae6ee306e130d2222ed4f7050f87a5 DependenciesID=59cdd46f41fb450c3ae297b19dcd4aee StaticDependenciesID=d9e1a565ce65457e4085998d3c629b73 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Yellow/slide_vertical_grey_section_wide.svg
+  importAddress: Guid(eb709ccac8203ad49b546ab845899d50) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Yellow/slide_vertical_grey_section_wide.svg using Guid(eb709ccac8203ad49b546ab845899d50) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '95204a8d1f26582c3d2b8f4417a8fa3d') in 0.0173963 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0004b5793ddf418bdf817286b47d29c5 DependenciesID=cb7be981a7b93a4bb812248d0b9dafa5 StaticDependenciesID=6c3ba13c63ddca1708f3cda5d5482dcb 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Double/arrow_decorative_s.png
+  importAddress: Guid(2fd734beca151974da9f437cb551773e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Double/arrow_decorative_s.png using Guid(2fd734beca151974da9f437cb551773e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7b6b311ecee003d5c8fceb03c4970191') in 0.0210759 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f067aaa431830d31fb2c9f12ac2accaa DependenciesID=ac1506af0134a1238f271bf83a5c5ec5 StaticDependenciesID=640c6ecfc5f5f55c1c42b4b3aabd9a0b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Default/check_square_color_square.png
+  importAddress: Guid(a60dce4fa6e4dcf48afbb6a76222b286) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Default/check_square_color_square.png using Guid(a60dce4fa6e4dcf48afbb6a76222b286) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '609e1093ed74913325dbf68ee64864ac') in 0.0210883 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9fb42d3a7ccc8f62b407ec79afe947ef DependenciesID=b80af70814c8e139542be479f26d4bc5 StaticDependenciesID=799a0d7bc7556c1904a86ec12281c8d1 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Default/slide_horizontal_color.png
+  importAddress: Guid(0be4a07c8a11b904995d86c641dde9ff) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Default/slide_horizontal_color.png using Guid(0be4a07c8a11b904995d86c641dde9ff) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a337a6d1134994fa4f8455dbd9d6c2f1') in 0.0267748 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=943bb1cd12c82f462889487ab97bad32 DependenciesID=b3b4fdf66e20ecc7e3bc8bcd4e4fc24a StaticDependenciesID=dc606dd9bc3fbba81357d3865d7a2315 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Default/check_square_color_checkmark.png
+  importAddress: Guid(4853ef69ca6f7b2459b2367c33fb96b4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Default/check_square_color_checkmark.png using Guid(4853ef69ca6f7b2459b2367c33fb96b4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c306c0d39e75a092b81efea048d02322') in 0.0251602 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=50d70045b528143e9e4eec61266496f5 DependenciesID=1b7abc621a21d0a139be3f2e3d30397a StaticDependenciesID=658518704fd4cecadacd989a6cbb09f1 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Default/arrow_decorative_e_small.png
+  importAddress: Guid(c68886ced3388ba45b50f71d62195215) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Default/arrow_decorative_e_small.png using Guid(c68886ced3388ba45b50f71d62195215) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '09520b55ee2b63af2fd798720c649277') in 0.01804 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0ae2fd025391d128d57dca885fd15990 DependenciesID=3385bf0638c43442eb3de32ce39e1144 StaticDependenciesID=525db1932000c538f2fe2ae4b4d054ef 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Default/arrow_decorative_w_small.png
+  importAddress: Guid(8eb8f91fa4f6d114eab2d01c2b62691a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Default/arrow_decorative_w_small.png using Guid(8eb8f91fa4f6d114eab2d01c2b62691a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5d1816543ba99317405932351ef51cd2') in 0.030998 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e8ec1ceccc68d87324b40752a5293c0d DependenciesID=9471ef0fe7564f591f6d2eb1bedea726 StaticDependenciesID=2a81250346676a79645d1012af3630bb 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Yellow/star_outline_depth.svg
+  importAddress: Guid(ff1115dabe3803c49adbdca901ad0a45) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Yellow/star_outline_depth.svg using Guid(ff1115dabe3803c49adbdca901ad0a45) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '5bda8d74d4c5ae5ee158c2276f25f9d1') in 0.019598 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=97fd1e528d6534d01796ee89e3f81ac1 DependenciesID=7e6962f23b679c578a4d0261c8c9ba71 StaticDependenciesID=d369eddd5766d4ed504d128d511b9eb9 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Yellow/star.svg
+  importAddress: Guid(15316c4481368f64c943864780a09025) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Yellow/star.svg using Guid(15316c4481368f64c943864780a09025) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'da8828eccf4dcc54b570c8ede6b7f86e') in 0.0321864 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=54abc5c8010b77bcecd9d40263125c67 DependenciesID=bc056316af91e008b6c10b374cb2468a StaticDependenciesID=d9411858ff50b4a4aa52ed7ad188b139 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Default/button_round_depth_gradient.png
+  importAddress: Guid(ac5f5346ae658134e905d2f741c51b0c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Default/button_round_depth_gradient.png using Guid(ac5f5346ae658134e905d2f741c51b0c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '73e217a7251c84adcd83eac81dbbfa23') in 0.0229604 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ab038d73e3241130c0fd6eb2de71d572 DependenciesID=76efe8363c5f8c0e40ad7f664858a693 StaticDependenciesID=1e344d554081fbb56d439f996dd06596 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Yellow/slide_vertical_color_section_wide.svg
+  importAddress: Guid(c6cee9dae82351740a450a084ed61573) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Yellow/slide_vertical_color_section_wide.svg using Guid(c6cee9dae82351740a450a084ed61573) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'de7de2a6c7eee72b2fc1dda55dc141db') in 0.021975 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f47a14c5f6fce1ef66e4663fcebf35f4 DependenciesID=ab6ccb7bfec33790c8d753a02773f917 StaticDependenciesID=1dcfd18dbb02f8b20f0ab95cad44e1e9 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Default/arrow_basic_n_small.png
+  importAddress: Guid(66a7e3671fd85e444be1ab25a52060ca) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Default/arrow_basic_n_small.png using Guid(66a7e3671fd85e444be1ab25a52060ca) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '47b8696519da415ff4006a3ee9be9995') in 0.0192291 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d13cc290b97eb470d7058a64d3fc8ae3 DependenciesID=2a590eb51c19378c682c944f809fbca2 StaticDependenciesID=13cbb82c0e039f42749ea8fa9bf0875e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Default/arrow_decorative_s.png
+  importAddress: Guid(944f72a8535655d46810d0ece164f48a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Default/arrow_decorative_s.png using Guid(944f72a8535655d46810d0ece164f48a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '222dcfe00e099ddb423b0472bf6d7405') in 0.021088 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=75719b7fec1dd89fd63631c30deb7050 DependenciesID=2c65077dfc2779547a6000b9cad4412a StaticDependenciesID=72bd600cedb475c12b88cb491ee8be8c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Extra/Default/button_rectangle_depth_line.png
+  importAddress: Guid(bf2c750e295becf44a6de6c8fdb9f6a2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Extra/Default/button_rectangle_depth_line.png using Guid(bf2c750e295becf44a6de6c8fdb9f6a2) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '2bfa07ace8b3fc5650b809986666adc0') in 0.0302686 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=07df1d9651df53d1f88da9b0dfda9de2 DependenciesID=60c557596e12218a648613db437c8436 StaticDependenciesID=fd89ebd1ef0c038478a29e8827a28ab4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Double/slide_horizontal_grey.png
+  importAddress: Guid(525c444f782696c4e8f2b3e23136f12c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Double/slide_horizontal_grey.png using Guid(525c444f782696c4e8f2b3e23136f12c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '05325e4cd333c2a18ad350334bbc7253') in 0.0225889 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e40075a348a4e5b70a181e3c0573cec0 DependenciesID=f93645b4a0e19ca225c6a73bc73370c3 StaticDependenciesID=8afbb0e87d4848325ce6a7a5497887ae 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Double/icon_outline_cross.png
+  importAddress: Guid(e47196dc70f433f4bac4d76abd1aef29) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Double/icon_outline_cross.png using Guid(e47196dc70f433f4bac4d76abd1aef29) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '2b26ccfb283fe586f7f7cd74a29ef44d') in 0.0210322 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2bfd2b0b2338e8150d96590f14199bce DependenciesID=e7c7b702e41b8a85a15afe2ebc97e6c6 StaticDependenciesID=1ad6b4db0f957df24f5a0bb22f384dfa 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Double/slide_vertical_grey_section.png
+  importAddress: Guid(cd6684f818872b4468301e5dc6c60103) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Double/slide_vertical_grey_section.png using Guid(cd6684f818872b4468301e5dc6c60103) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd718ff118c126e4c67f10ec9d4d581d2') in 0.0232721 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5c57f29928e030711cc251a45fb286fb DependenciesID=0639a2a787000206a41b53b2f8ffa0d9 StaticDependenciesID=60e743e9c7dac051a12a6332994c6ff4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Extra/Default/icon_arrow_down_light.png
+  importAddress: Guid(5466a6f6405e88f4886cf2f61fb37020) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Extra/Default/icon_arrow_down_light.png using Guid(5466a6f6405e88f4886cf2f61fb37020) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9f5349fface9a78cf3b656eb34b9f450') in 0.039446 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=99569232242ec4404b77053bdd83f1ce DependenciesID=27e57015e379c68ba58dfd6ea2bab833 StaticDependenciesID=5ad27ffda9dfa3839c2827d6c39442c7 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Double/check_round_color.png
+  importAddress: Guid(518a72cdac07f234c8f226bd0b249048) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Double/check_round_color.png using Guid(518a72cdac07f234c8f226bd0b249048) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '2846a3d8a52aa40094ba2330c50119f3') in 0.0499966 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=093c7cab45226b0b68cc4a75e36df3d7 DependenciesID=a66a934d808d09722bbecbd819157521 StaticDependenciesID=0660986d557d0ac3da46817c83988957 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Extra/Default/icon_play_outline.png
+  importAddress: Guid(d324172af033ef346b767299250029c7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Extra/Default/icon_play_outline.png using Guid(d324172af033ef346b767299250029c7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '2707f4846af1e66197175aa24215602a') in 0.0205589 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=22904d9cc4dd1d9d1a33912633500e55 DependenciesID=913a6a3c69760a373224d2a956b68dd4 StaticDependenciesID=6ffa24bb77955a7ba7de2bc799324133 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Double/button_round_gloss.png
+  importAddress: Guid(6550b86c94981144babb2435a13330be) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Double/button_round_gloss.png using Guid(6550b86c94981144babb2435a13330be) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9a0869dbbd2e4fb7400640f4df3ca70d') in 0.0342301 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=27b28c2a4699f0712c308999e6610845 DependenciesID=fc3c2e252d1bd56782b59c5fac6ac231 StaticDependenciesID=9eb1cb52e05625d9b4accc378a392156 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Double/slide_vertical_color_section_wide.png
+  importAddress: Guid(3c0c0ee84bca2d748b040c9c0d256c51) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Double/slide_vertical_color_section_wide.png using Guid(3c0c0ee84bca2d748b040c9c0d256c51) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '65e9e46501cf6f274ef55756fc802bab') in 0.0419289 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4e83902efd3f2abc4d6d9dcbcd23efb4 DependenciesID=fe4b88b573c6c6bd410add4ab6fbbfb4 StaticDependenciesID=27ba5a784379674a64a813112567e390 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Extra/Default/icon_arrow_down_dark.png
+  importAddress: Guid(355bc114b56f2b94c93bb9e6ccbb9765) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Extra/Default/icon_arrow_down_dark.png using Guid(355bc114b56f2b94c93bb9e6ccbb9765) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f2c9390c569207f7f9b50049a9f4a133') in 0.0411415 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1d86de2e2bbaafce5e63579a22f5db7c DependenciesID=17620780beeb35e34a42ef8a5a32e748 StaticDependenciesID=e3e0db6ba4910b80dd20097359c1375c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Default/button_rectangle_gradient.png
+  importAddress: Guid(ef9e717680c3a504f8a82686b5a84c76) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Default/button_rectangle_gradient.png using Guid(ef9e717680c3a504f8a82686b5a84c76) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1740fdfc7cc246411a50d6af00d9b8e1') in 0.0219004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=23ad502ccfa1cbf1fc3344f38be58244 DependenciesID=58907ff74884ee1c8b06499e5269ef5e StaticDependenciesID=3eb46f12d7a66e4ea2d1cc71647d3446 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Default/button_round_line.png
+  importAddress: Guid(931667fc0b470374f8c1a7fb23c261b1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Default/button_round_line.png using Guid(931667fc0b470374f8c1a7fb23c261b1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '360292212a8b8cd160c1f38595f5dcf4') in 0.027134 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=946be02f2a0cf65cd6135177b4dc97ed DependenciesID=a27c603e3f50e4fa768b866c58cd7f6e StaticDependenciesID=942a1736725e8fbe1ea4a95fe65921cd 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Default/slide_horizontal_color.png
+  importAddress: Guid(342eed14be1aa714d8bd8a126a47ab9d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Default/slide_horizontal_color.png using Guid(342eed14be1aa714d8bd8a126a47ab9d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1e98d90b511374c1fdb8009790fd6e9c') in 0.0220611 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=af4a58df392402f995295137bbf210a9 DependenciesID=2c1a2a27b30fd72fe81496110c50d8c3 StaticDependenciesID=74cb8e4a7c4f72cc200b96b4255cddc3 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Default/button_round_gradient.png
+  importAddress: Guid(b44fe91e78317174cbc789cd57e8dd71) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Default/button_round_gradient.png using Guid(b44fe91e78317174cbc789cd57e8dd71) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '695b432235833f577a7d9db1e971d1b6') in 0.0213219 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a0172d96d1bdf289932ad9253707e234 DependenciesID=6e3af3a142ba0551c3a88544082a9286 StaticDependenciesID=20a0db54db972f44686148a7a977bf32 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Default/button_square_gloss.png
+  importAddress: Guid(7c32107331f2d1441a5a4714d597e288) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Default/button_square_gloss.png using Guid(7c32107331f2d1441a5a4714d597e288) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f4221f1c3609a68f6444dc4530b281d6') in 0.0236261 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1b587152359414c7ddd93b1887b39a03 DependenciesID=d75a326c881ed2a54555b1ce4977860e StaticDependenciesID=026959faaa4fa5921c0399410834ab7a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Default/arrow_decorative_e.png
+  importAddress: Guid(c1a8101803838244b8dc236487cd326b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Default/arrow_decorative_e.png using Guid(c1a8101803838244b8dc236487cd326b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e633e18cbd9b562085b9f22a69ede433') in 0.0240373 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=13802c31bae8f1b9bc6ea9a234222714 DependenciesID=8661833466585b3b7b8cf86ff9be2ab7 StaticDependenciesID=183497e3e556dd5d553ec45102f41100 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Default/button_square_border.png
+  importAddress: Guid(23e82bf8f33af2847bb3b0d94d493c1d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Default/button_square_border.png using Guid(23e82bf8f33af2847bb3b0d94d493c1d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c2ded9198d4eb720fdc289535b8c49ec') in 0.0182677 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9a74b9ca1280a42b87e748c3b417db73 DependenciesID=3558abaa6ffc2557b093f5129d03a5bd StaticDependenciesID=fc64d0baee67a9f786f846252af5f15b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Extra/Double/icon_arrow_up_outline.png
+  importAddress: Guid(992a1aa1ef1535041922f0d3badc1d70) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Extra/Double/icon_arrow_up_outline.png using Guid(992a1aa1ef1535041922f0d3badc1d70) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '84ef0e7e2719e6fa6d6ce4427fbb1501') in 0.0367332 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=53e80ddd98ec0ff86ba2970cfda9c4fd DependenciesID=17f705fa81dfa3f1fb9156746902a76e StaticDependenciesID=72db0a40b251ff1d15360cd891245f0d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Default/button_round_depth_gradient.png
+  importAddress: Guid(0dd7a35aa2608b44eaceeb5304e1dcf5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Default/button_round_depth_gradient.png using Guid(0dd7a35aa2608b44eaceeb5304e1dcf5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ead3a1dea27e86a8e6400174310cdc87') in 0.0273009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a6bb579d818f6a8ad600f2749c006292 DependenciesID=44901b8142a00df7766652359ee0b9f3 StaticDependenciesID=ca35c77ba45366b9f3377035937af10d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Default/slide_vertical_color.png
+  importAddress: Guid(07744f53cee296b469fbc4d109e97a37) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Default/slide_vertical_color.png using Guid(07744f53cee296b469fbc4d109e97a37) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c1891505c3e840cd037d9957d2c06250') in 0.0205896 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3bdf7bd10d718d606d1d4c35b1f3d666 DependenciesID=beaef98d35b62e68a523be7acd2b0247 StaticDependenciesID=aa77ebef1324e94cb1daaddb4bc50654 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Double/arrow_basic_w_small.png
+  importAddress: Guid(3030c7519ae39a34d84993eab5f6c205) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Double/arrow_basic_w_small.png using Guid(3030c7519ae39a34d84993eab5f6c205) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4d6bd0bfb9177ce63ec364f83fd78955') in 0.0241881 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f6cea9052cc9836c048c9f3546ce88f3 DependenciesID=7265bc1d97410e4b8f763e1ed4c89d15 StaticDependenciesID=dccf4288dccf496424a7a2948c65fef0 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Double/check_square_color_square.png
+  importAddress: Guid(faa2735e2983da642992f9b21ebe0565) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Double/check_square_color_square.png using Guid(faa2735e2983da642992f9b21ebe0565) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '03cfc7f4aa7a5c192d56822e42ea997f') in 0.0503561 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c5306762fd31a22ceddba524d45e6d32 DependenciesID=43536b039b83558be0d121717e4f8491 StaticDependenciesID=e4bdc5547d7f716a490bb08e29df69a6 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Double/button_round_border.png
+  importAddress: Guid(aa85ba774816786439a19111d0266126) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Double/button_round_border.png using Guid(aa85ba774816786439a19111d0266126) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '83c50fd205b4d405e9d42f05057073a8') in 0.0346526 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1d972becbe0fcff83aaf42e0c8b8060d DependenciesID=d502bd8d34a3bebd8d99cb2c0ab454ea StaticDependenciesID=4fac8ff90624ac4a126e9d744e893702 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Default/arrow_decorative_w.png
+  importAddress: Guid(2b6930e0ab010c242b061304621c7124) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Default/arrow_decorative_w.png using Guid(2b6930e0ab010c242b061304621c7124) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '32a42b7947f0f43d06afedb396ff94d4') in 0.0320748 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=99fb47f0504588c2525299e4608f771f DependenciesID=a415162c509753ea0703bcedda7faa84 StaticDependenciesID=1059e6a191a5c41af2a5561b11c6e805 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Double/check_round_color.png
+  importAddress: Guid(fdbfd9e78e9fcc14fa1874d9d077e569) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Double/check_round_color.png using Guid(fdbfd9e78e9fcc14fa1874d9d077e569) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ca302cd765d57f53499204f449d8cd7c') in 0.0313921 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cede1a2c711338ba7040521e1e7eac2b DependenciesID=a96770dcdaa23c028459737df2bbba62 StaticDependenciesID=cc4965561457074023b2d96117158461 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Double/button_rectangle_depth_gradient.png
+  importAddress: Guid(71cd39953d097c34098f086c2dbf2219) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Double/button_rectangle_depth_gradient.png using Guid(71cd39953d097c34098f086c2dbf2219) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4f828886a9196914b791f083c6d40bef') in 0.0177594 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c17561900eed6404e779f47f4d2dd916 DependenciesID=6021a488ef635bb975228338bf5a4e7a StaticDependenciesID=5eed7bcb930b1a860a16b5560ceb345e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Double/arrow_decorative_n.png
+  importAddress: Guid(1a05474a78afec94fb9be1ba58fabe3d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Double/arrow_decorative_n.png using Guid(1a05474a78afec94fb9be1ba58fabe3d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0b0b235ba79fd7d42095be43954d7774') in 0.0464718 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f93f6fab9bb5a08c3ef6febe91a9df48 DependenciesID=9989d418ea2a21be6415a82a4885341c StaticDependenciesID=8d1577d8c10d44951d2d7d593d8a59fd 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Double/button_square_depth_gradient.png
+  importAddress: Guid(fdf6471b1eff29e4ca36945fa4870be8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Double/button_square_depth_gradient.png using Guid(fdf6471b1eff29e4ca36945fa4870be8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ad62383ab2a380abee0574e1b4914c78') in 0.0170168 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=605d0630cc5c4d597a8d792d6c32c30c DependenciesID=29aaeed2c7e6b00c8ece8ac82734a30f StaticDependenciesID=a7eae56810cce77529187f9e93993dec 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Default/button_round_flat.png
+  importAddress: Guid(a5ce3b3403c5835429e26ea25beb86f4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Default/button_round_flat.png using Guid(a5ce3b3403c5835429e26ea25beb86f4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'abee616e7c9eda6c32105771a4e70624') in 0.0286722 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2e32e9c2571a2c7468b288ce23481c6a DependenciesID=7b589b562e2993fd566a8d1287ed6a49 StaticDependenciesID=d821bf09900710504a5b0a95b831e0d9 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Default/button_square_depth_border.png
+  importAddress: Guid(650de336c8c0e7941b8b68ec4f770616) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Default/button_square_depth_border.png using Guid(650de336c8c0e7941b8b68ec4f770616) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '2ee9074751ac19a2bba658eadfa6cd08') in 0.018693 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=34841fc9a6448eb1e87ca275fe1d00b7 DependenciesID=1203b56a90ca2767a51385b3b732f9a7 StaticDependenciesID=4236c94ad2e52ee4929ccebd6d611a92 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Default/button_rectangle_gradient.png
+  importAddress: Guid(81378aa4830b30340a8b239704d9bd54) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Default/button_rectangle_gradient.png using Guid(81378aa4830b30340a8b239704d9bd54) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a0d7c06f36c54b69c718543733152c03') in 0.0187506 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6fe60afbcf7c6f9b39e9b6d9312ee705 DependenciesID=536171806ddc250c014425ad14305643 StaticDependenciesID=6cd0b9a007172e5e2d64121fa5fa106e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Default/button_rectangle_depth_line.png
+  importAddress: Guid(ccc7fe39d4167944b8b08da7a522f885) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Default/button_rectangle_depth_line.png using Guid(ccc7fe39d4167944b8b08da7a522f885) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '1a2b2b431d1fdacbdd4cc9717087190f') in 0.0218639 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3be9933f9bd07c24e2997a9bb823200a DependenciesID=205a0b9b873fe1e11ea611836fe7fa81 StaticDependenciesID=2fd9d2772d303afe5b2ee7309a749518 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Default/arrow_basic_w_small.png
+  importAddress: Guid(1af77db393ab6094c9a59ea3d02705e9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Default/arrow_basic_w_small.png using Guid(1af77db393ab6094c9a59ea3d02705e9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c3ee2518b319ec129a1a5074c7ca4550') in 0.0649696 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bcad6b72f51d418c02f24b96dc8a94b3 DependenciesID=ff475fc7f3be2ef8090616332937d0e1 StaticDependenciesID=d96ff9483a2d3ebce303082430138b57 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Double/slide_horizontal_grey_section.png
+  importAddress: Guid(895f45d857eef834c89e86c39e500fbc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Double/slide_horizontal_grey_section.png using Guid(895f45d857eef834c89e86c39e500fbc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '48fa4b2e1e3d2fc189fad7e3c0d31647') in 0.0242464 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dc513017491f2b0844b32be4930d6f20 DependenciesID=2d3cb8785d9b80ae6c5a117a5caae54f StaticDependenciesID=fdcf09f90d0287337a09a8f089fa5d9b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Double/button_round_depth_gradient.png
+  importAddress: Guid(8a0b1f09d2d8e114c9d035cbb9c3e650) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Double/button_round_depth_gradient.png using Guid(8a0b1f09d2d8e114c9d035cbb9c3e650) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c109ff2a1cb9fd41aac459a91643b38d') in 0.0249985 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=518aeb5714ed5c524dbe422a3b27eb42 DependenciesID=f0e30de4b011fa50903108130543ff81 StaticDependenciesID=6dcc61756b243bb35c611cb2b1f9cd77 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Default/slide_horizontal_grey_section_wide.png
+  importAddress: Guid(1a621d130f018d548ad2d5b8d3726147) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Default/slide_horizontal_grey_section_wide.png using Guid(1a621d130f018d548ad2d5b8d3726147) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '68c593fa43f589f9b241787a8a3bf4f5') in 0.0244956 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e50fa8d6fa33e289745efb3c60bcf0db DependenciesID=2fc069f15bb79e16ea5b3f0742e9d100 StaticDependenciesID=b02dd43742f70d14fc38e71c42793ae5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Default/check_square_color_cross.png
+  importAddress: Guid(0b2f59ce5c13be5438afd000b95e7f77) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Default/check_square_color_cross.png using Guid(0b2f59ce5c13be5438afd000b95e7f77) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '65ef554e99586d6edd38107e8c837d1f') in 0.0164182 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d043ccb27dc6e6642f83805b538a9f07 DependenciesID=2bbbfbce71d41e3829523a76a4fbfb64 StaticDependenciesID=d818146931e7d46076696940ec1aef09 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Double/arrow_basic_e.png
+  importAddress: Guid(1d522767b49a33446b9e11a8e043bb14) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Double/arrow_basic_e.png using Guid(1d522767b49a33446b9e11a8e043bb14) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd458e3aec919f0c91717b638435efdd5') in 0.0202208 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6f0d6716f865e8ec63cfc03bbe8aab1c DependenciesID=386b7023ed7e53b8a8a0af65797bacaa StaticDependenciesID=c6514629155df2dbbc6d37254920bd78 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Double/button_rectangle_flat.png
+  importAddress: Guid(1efb181f0d03c9348a724aec567d7f3e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Double/button_rectangle_flat.png using Guid(1efb181f0d03c9348a724aec567d7f3e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '074d9a9b385517f23b216d501c933ab3') in 0.0406659 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2bc52600362f4c21643817f8d4efd83f DependenciesID=df37adf809c500d2c7d8f777d310eaad StaticDependenciesID=0acba4d6e41c5d70fcaf9770bd71cfc2 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Double/arrow_basic_n_small.png
+  importAddress: Guid(2f569e6eab1080b41a992f6f1592a074) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Double/arrow_basic_n_small.png using Guid(2f569e6eab1080b41a992f6f1592a074) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '2e6b160bd81603a394a5d6e7f5720d74') in 0.0550265 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=61e56b1f5ed8a5187351b0efdca96b0c DependenciesID=fd1276c0a6d3bc7f7e48f51fd9851ef6 StaticDependenciesID=b03f30b0d7780285e80145f42c680d74 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Double/arrow_basic_n.png
+  importAddress: Guid(857bd0d75c430ea4d86b9144e02178ff) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Double/arrow_basic_n.png using Guid(857bd0d75c430ea4d86b9144e02178ff) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a3eea2651ebe7c2d0416cfeb6322195c') in 0.0381197 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=acaf639fcb454b800a731203932d18cf DependenciesID=7ed01068d52475aaa35fd878133be315 StaticDependenciesID=e873240974dd28617a06e4b73114e502 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Default/check_square_grey_cross.png
+  importAddress: Guid(258fdb398a0476a4e8e1429c36af0cb9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Default/check_square_grey_cross.png using Guid(258fdb398a0476a4e8e1429c36af0cb9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '4825d09836b58bdd7121024879f3e35e') in 0.0179688 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=04ff6a8e9fa2b8073c9e81c0cc7d7ebc DependenciesID=6eb14354e31be040c1c737d507eb9c18 StaticDependenciesID=c036045ebd19ff0ffdf07a8691e7ee7c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Double/icon_cross.png
+  importAddress: Guid(a5823e3f5fef45b41bfdc0d80a9a545f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Double/icon_cross.png using Guid(a5823e3f5fef45b41bfdc0d80a9a545f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '3b414dc50d2fd443c9b95887191d4f29') in 0.0200584 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d31a983880c950825f6ac13a8d03ccee DependenciesID=86b5563fe107e9a2b3fd0ceb9209e587 StaticDependenciesID=7a3e810ef2be1ca18c3a7b2868b25d24 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Double/icon_outline_circle.png
+  importAddress: Guid(8ccf21265b350834cb49e1916ae41a10) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Double/icon_outline_circle.png using Guid(8ccf21265b350834cb49e1916ae41a10) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'be2af747609773841e394f26f53b959c') in 0.0251621 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c588ba2f60930643d843884d54225dde DependenciesID=b59a57528b5ea487a83f9d28024359a3 StaticDependenciesID=a691cf63d38ff984a96780154cfa2a27 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Double/check_square_grey_checkmark.png
+  importAddress: Guid(852c2071cda18324ca6697ee8ed9c2be) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Double/check_square_grey_checkmark.png using Guid(852c2071cda18324ca6697ee8ed9c2be) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ae7e474f4d06484e1e06a91d49d79d22') in 0.0752177 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1e37db1a49e97ec033ccd8e2a031d895 DependenciesID=610fd886e704dbd27bac29a10e725028 StaticDependenciesID=6a2ee0d95988f49c01510f895f33debb 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Double/check_square_color_checkmark.png
+  importAddress: Guid(37453fbb859c5074cb9eb2b3577ce8b7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Double/check_square_color_checkmark.png using Guid(37453fbb859c5074cb9eb2b3577ce8b7) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '493431e1eb4608b28b57becad4665b16') in 0.0194431 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=51542def171f1e2f99891b77afef578a DependenciesID=cf03eb68c875c908e575bb8518e5ba65 StaticDependenciesID=52a12468274e21ed3c773182ba1c91e8 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Double/slide_horizontal_color.png
+  importAddress: Guid(e9ebdafb26e20bf4e99d44342fefbf14) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Double/slide_horizontal_color.png using Guid(e9ebdafb26e20bf4e99d44342fefbf14) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ccb8e70f0bfb71f4c33dbb2cffd0763f') in 0.0308213 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=36b51e4a4bd9b3cd4ac9595c681b939d DependenciesID=67822e8801701af9fb6dea805d316239 StaticDependenciesID=b7c9d486cf32f2e11a7de86a40622907 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Double/icon_square.png
+  importAddress: Guid(41bef06b813a61c408a9b9c162983211) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Double/icon_square.png using Guid(41bef06b813a61c408a9b9c162983211) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '91976d35fa38917189219bd0b8025c68') in 0.0166638 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9c7e4054cdad7b4518d467311d436414 DependenciesID=65cd789305d7a004a825cd71c75abea4 StaticDependenciesID=f0b39e75874216bcfaa3aa48ac1c348e 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Double/star_outline_depth.png
+  importAddress: Guid(793e074748bec8143ba377a31fb0228c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Double/star_outline_depth.png using Guid(793e074748bec8143ba377a31fb0228c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8819a8167cfa4ec94897676bd2462314') in 0.0238449 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6df369b59b948d5dc9f232bf0d3c2989 DependenciesID=e16ca7ae69807168df5614aa09ed4077 StaticDependenciesID=4e58dfbb9b01bc910c8ee93da78f4251 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Default/button_rectangle_flat.png
+  importAddress: Guid(9684fcf4c7f0d9c4eb8e0b898dbb2563) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Default/button_rectangle_flat.png using Guid(9684fcf4c7f0d9c4eb8e0b898dbb2563) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'bfa3fe7d4fe7b2e1d92e4f1aaaef6b97') in 0.0177811 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d89954ee7f60350560984699e1e76bd1 DependenciesID=659f126e1081ad16521954af33bec7f3 StaticDependenciesID=86ca17a2273023e7189d065cfc062a51 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Default/button_square_line.png
+  importAddress: Guid(7064317584def844ebfbe6e11283b695) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Default/button_square_line.png using Guid(7064317584def844ebfbe6e11283b695) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e6455fea0c11a7b701674bd8e33b8dd3') in 0.0239946 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1e4df9a0ac161694a9fde7fc023b814c DependenciesID=4a23ff2f68db39d35d367adf9d0294b0 StaticDependenciesID=735af11d256c75dfba8819c2daca6b17 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Default/button_rectangle_depth_border.png
+  importAddress: Guid(1c28a7eddd6f27b4884c1daecd268469) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Default/button_rectangle_depth_border.png using Guid(1c28a7eddd6f27b4884c1daecd268469) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '2bef4c7c3dd311a98ffec6c9e620cf6d') in 0.0320188 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dc29d1d92502d7edb8fd1c87c2822973 DependenciesID=9834dcd38f1db47afd82ec883ea29b30 StaticDependenciesID=37b17e38060a1b7930b73ec46892d941 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Default/button_rectangle_gradient.png
+  importAddress: Guid(d85c8d1675facbf4688c7b776f3f4d8c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Default/button_rectangle_gradient.png using Guid(d85c8d1675facbf4688c7b776f3f4d8c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0a7b6b6fd7ca4aeb083ccd2b084ea723') in 0.0163789 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=063e619a7f2f29b332bb2207e573e14e DependenciesID=c8a196ae02e8ecbb98dcf7db369de7d2 StaticDependenciesID=4119759d18d8799e2f34160205e7565a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Default/button_rectangle_depth_gloss.png
+  importAddress: Guid(f41d7e5385f23b94b98efb5bf00f9c8a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Grey/Default/button_rectangle_depth_gloss.png using Guid(f41d7e5385f23b94b98efb5bf00f9c8a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '19cf38a78da1ec4c468262256b22fe47') in 0.0225502 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d4bafeca9043ed84532c5c9666818643 DependenciesID=b031fc6be80c468f9af6880e28a60a04 StaticDependenciesID=9a0f3150775ee312c74dd37cc958246d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Double/slide_hangle.png
+  importAddress: Guid(31d0848b11eaad44ebd46499eb45a099) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Double/slide_hangle.png using Guid(31d0848b11eaad44ebd46499eb45a099) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'fb616e69b2bab8c9e35557b08305c255') in 0.0205014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=307e0bfd382ab16836e3f45d254615f9 DependenciesID=c11e8b2db74b338ec12c3c87f5aa3af2 StaticDependenciesID=e55fb868bbe44238ba93822dc8bd875f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Default/slide_horizontal_color.png
+  importAddress: Guid(2a0e894e4282e4244aefb9be86a0ae28) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Default/slide_horizontal_color.png using Guid(2a0e894e4282e4244aefb9be86a0ae28) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c61bdc1c812c414ebd3a766235467806') in 0.0529498 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=474d7ddb770e8f833f7590ceb8b31e3d DependenciesID=d43a92d1eb6b877353d6f4744ea63e9f StaticDependenciesID=3626b077cae66f931a7441ab8033f3b3 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Default/icon_cross.png
+  importAddress: Guid(9b91a5439336afa419aa39a07d1bc950) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Default/icon_cross.png using Guid(9b91a5439336afa419aa39a07d1bc950) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '8ce045f74198037747ce4746f4193969') in 0.0190192 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a2b5dcbfb33b18b7aae8893bfd56d20e DependenciesID=a1ec5123bca0114c86fdc76421435e84 StaticDependenciesID=a66f8120e935092f146c3af0a0e03cca 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Double/button_rectangle_depth_flat.png
+  importAddress: Guid(89ca79b7efc909c42ae754ff86b0e5a6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Double/button_rectangle_depth_flat.png using Guid(89ca79b7efc909c42ae754ff86b0e5a6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f48bbc94e4b17f0b86c19a9abf87a797') in 0.0383613 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=28de85b3ecd164691e9dc92d331b987a DependenciesID=f11478f963c0d40f85ca9a1962e23917 StaticDependenciesID=d22fc50d6917baaf1fe23ef0c95eb92f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Double/arrow_basic_e_small.png
+  importAddress: Guid(bf011e03e80657549af94562490038e0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Double/arrow_basic_e_small.png using Guid(bf011e03e80657549af94562490038e0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '9506bd21614e17964994ee7a23322bb3') in 0.0222396 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4e54fb5142dbaf32757e7b366f5cdb1b DependenciesID=c46a0302ac46e2c36637f7407a0a8869 StaticDependenciesID=3e8599796122f57b5040773b15352098 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Double/arrow_basic_s_small.png
+  importAddress: Guid(3796c10dba0bc2940890892ff5cb38b6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Double/arrow_basic_s_small.png using Guid(3796c10dba0bc2940890892ff5cb38b6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '473f592e3dfedb340b91a5831786b3c8') in 0.0171312 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=16b062302719d686d449f1ca3a897ea7 DependenciesID=04752f2bec601a4aee1457196e031de3 StaticDependenciesID=7340072659a52543bfb8fece8f871b35 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Double/arrow_basic_w.png
+  importAddress: Guid(72a08f7cbd8acef49a7e78a3eff358ab) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Double/arrow_basic_w.png using Guid(72a08f7cbd8acef49a7e78a3eff358ab) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '07af9ab56ccc73072c580536977e0129') in 0.0218159 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ff471c1c76b694c409ac9b7f89e7d97d DependenciesID=7d07b42179eeb41afea85e9d872c96e9 StaticDependenciesID=c2dcaf4bca2fab0141708c40530154ca 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Default/arrow_decorative_n_small.png
+  importAddress: Guid(8f1a92a5099d2a6439663d2f007d8493) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Default/arrow_decorative_n_small.png using Guid(8f1a92a5099d2a6439663d2f007d8493) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ec312f682372247e33f94ebc4347106f') in 0.0531957 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=202bab71aae82fc2e84137136336cbaf DependenciesID=753425cd443ceeeaa96c86086f4a0f83 StaticDependenciesID=7d9a890a7a80e547a82945d807350e60 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Double/icon_outline_cross.png
+  importAddress: Guid(dfe076a91873fe3428089f056b196296) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Double/icon_outline_cross.png using Guid(dfe076a91873fe3428089f056b196296) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '977a49ee0360528cc95240eaf3ee297a') in 0.0214106 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=419c7a011bbd5060e7ab95688f3baf93 DependenciesID=7e536aa9499025e6543cb12621d429ef StaticDependenciesID=56bba42e6230b74f11767de39c59b8ba 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Double/button_rectangle_gradient.png
+  importAddress: Guid(306e6f3ee59805d4895b50cc19b3d556) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Double/button_rectangle_gradient.png using Guid(306e6f3ee59805d4895b50cc19b3d556) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0d88bb2f14a28746233f90be099d4c29') in 0.0304657 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=086fa390611c4edd12ddc11128afc55e DependenciesID=596405b318e8dc8bb1c7fc317d8d87c0 StaticDependenciesID=6f7c27e7504a4fe30a456a36ed168124 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Double/check_square_color_cross.png
+  importAddress: Guid(74feeda88c3c1a74982533b55bcd1334) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Double/check_square_color_cross.png using Guid(74feeda88c3c1a74982533b55bcd1334) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ab2e303196c83011e23ba65a4c53ca2c') in 0.0167922 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7cc2ee5ec3cb6c9e2315396a7f5b35f9 DependenciesID=8fcb20c5d7da79b5cacdf7c00d37aa62 StaticDependenciesID=421e5a54bf2d7babfc0d7df11a96470b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Double/button_round_flat.png
+  importAddress: Guid(12ef43fadd8a7d54c91f8bb3e1a9f176) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Double/button_round_flat.png using Guid(12ef43fadd8a7d54c91f8bb3e1a9f176) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '605e80d302aee254511d2d810103fcaf') in 0.027304 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2309d4ad89140c5d771bc9f89521bb80 DependenciesID=8315d26bd4b8c9f881c24fa621f58e79 StaticDependenciesID=1b9272e83cbb2742cbc45b26cfb92ec4 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Double/button_square_depth_gradient.png
+  importAddress: Guid(6ed672ca5613b0c47a2dec60640ff84d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Double/button_square_depth_gradient.png using Guid(6ed672ca5613b0c47a2dec60640ff84d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'ba369d4268482b3c48e9aaac291c4db0') in 0.0198431 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cea6e5a5cd36b5efc0df28c83430d0ef DependenciesID=747d22ba0b826e85db75defcdd9c4b31 StaticDependenciesID=36169d7416fab4fa5bc5ce83310b0a17 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Double/slide_horizontal_grey.png
+  importAddress: Guid(6dc42aa86fb3cff4e91ef77c65b1554e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Double/slide_horizontal_grey.png using Guid(6dc42aa86fb3cff4e91ef77c65b1554e) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '2267f9d4b609ce2ff842d1634fcd0225') in 0.0242707 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1e89bb2b1eba513bae86d53210c0e659 DependenciesID=b0552ec3431f98ea8fd3aa4b67468d8b StaticDependenciesID=a33c6af7b2adafc61473f016d08773a0 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Default/button_square_depth_border.png
+  importAddress: Guid(c6b60753e4216c5459f073e73b35154c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Default/button_square_depth_border.png using Guid(c6b60753e4216c5459f073e73b35154c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '15148602ee252083802f5689fc14c25c') in 0.0214004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=af80e6bad1e60b5daf1853edd2ef5d2c DependenciesID=6a8096392ff808efda0111c29efec8be StaticDependenciesID=b1dc52f3f6f679a0b2da5724fc0a2d5c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000051 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Double/star_outline.png
+  importAddress: Guid(9d8c067ad1fcb81459d031c057bbf67b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Double/star_outline.png using Guid(9d8c067ad1fcb81459d031c057bbf67b) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '106cfc360eed15ec61f73aac00f32226') in 0.0573768 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a0b4e2ba1b3976f1ae0608e06dbfe819 DependenciesID=f6f44d3692067264c526ef079b61fdef StaticDependenciesID=581bafc1ce48b8eb2ee47e32108b2efd 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Default/arrow_decorative_n_small.png
+  importAddress: Guid(4157aa2dc0eb4ff47a209d8d7fcead95) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Default/arrow_decorative_n_small.png using Guid(4157aa2dc0eb4ff47a209d8d7fcead95) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7965e95433fe150f31dc63188eba577c') in 0.1219933 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=372ec86e0caeb01280b7ef089ac537c5 DependenciesID=ba539ff4bce2b072de44c3d939fff6e3 StaticDependenciesID=46427fdb77dc1dd8fff4317e32b6b139 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Double/slide_vertical_grey.png
+  importAddress: Guid(e619c3c08284d9c43bf57750644f9173) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Double/slide_vertical_grey.png using Guid(e619c3c08284d9c43bf57750644f9173) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '851865440b7677f706d5cf1eb3ab282e') in 0.0225759 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=130fcf23d0354f237aedc8393cefc78f DependenciesID=9dc7140c779d237ff7cc595c564aa2d4 StaticDependenciesID=5d527aefb85a2337e83a04534451d341 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Default/check_square_grey_checkmark.png
+  importAddress: Guid(067d6cd02fee5df4aa7fbe553855a4f0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Default/check_square_grey_checkmark.png using Guid(067d6cd02fee5df4aa7fbe553855a4f0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c727abbb8ba34a1b200b2dc0c69a5750') in 0.0481256 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=468a996e4284fba1dbc89456f12d0b63 DependenciesID=2b8bd29c4721d0db4be0ef1e3388b267 StaticDependenciesID=259e4b858ad6298316d801847d6acc40 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Double/arrow_basic_e.png
+  importAddress: Guid(ae97f4660c1f9934799bebe2740544c9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Double/arrow_basic_e.png using Guid(ae97f4660c1f9934799bebe2740544c9) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '466834362b303b2bb3c15b1d2b24112b') in 0.0223291 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5ffc9495759738e8042036e691882373 DependenciesID=45796c8a30641f51142aa84959eaac28 StaticDependenciesID=2bbfdb7e443a696bf61bce427027890f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Default/icon_outline_circle.png
+  importAddress: Guid(b00aaab7812d64b459ee5eca211774ef) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Default/icon_outline_circle.png using Guid(b00aaab7812d64b459ee5eca211774ef) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c257a87d6ea770b3312bc101e9947471') in 0.0527863 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=825bda81f0aaea8aa8258bfe6856edcf DependenciesID=1adda44cfd59229859273c56415c87f8 StaticDependenciesID=9c9a78c8710879be25f4ad35a1563b12 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Default/check_square_grey.png
+  importAddress: Guid(f3fa23c83ab6cf243a45464b1334ccb5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Default/check_square_grey.png using Guid(f3fa23c83ab6cf243a45464b1334ccb5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'bf45cca183f354a7b07b164b8e81b9fd') in 0.0204903 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e95a6d6a44c2ef7b20681f413657823b DependenciesID=c912ef6397ec47e53f20acbca7ccfa55 StaticDependenciesID=c307ad258cc7d0d5b3550eb2532f9069 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Double/star_outline_depth.png
+  importAddress: Guid(b977b24def16fb54190b1da1a096d369) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Double/star_outline_depth.png using Guid(b977b24def16fb54190b1da1a096d369) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'f4321d8481da5cddf7f7999e617d5431') in 0.0446676 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8b735223749f2b17c4350513a5500f8c DependenciesID=5b7a6dc706d65033cad763283a0a801e StaticDependenciesID=b70582cb75f7f2dd7d53a70cedc6385f 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Default/button_round_flat.png
+  importAddress: Guid(945966ff832a66f4791b0723851e471c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Default/button_round_flat.png using Guid(945966ff832a66f4791b0723851e471c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a22b8ddc653124d6b20b4c505a8a7300') in 0.0267301 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9f52214ddeb0a402b220462576fcba9e DependenciesID=c16e9b922b099a32d35d3047f0c829e6 StaticDependenciesID=6f8a3fd93a75fe49c54b378a7ac0bc10 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Double/button_round_depth_gloss.png
+  importAddress: Guid(72b54a0c37496cf49a33cfca06b23488) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Double/button_round_depth_gloss.png using Guid(72b54a0c37496cf49a33cfca06b23488) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '59a682391cd5fa3017db9c0dd80693f2') in 0.027099 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3b6b543168702611399025c2298a9eeb DependenciesID=e9ecd7163509d8697337c11287309cbb StaticDependenciesID=c22d96ec30558b8c81491e5643cab2ab 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Double/button_round_flat.png
+  importAddress: Guid(0e41d51df1ec0a64a9449cb4c3a4fb88) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Double/button_round_flat.png using Guid(0e41d51df1ec0a64a9449cb4c3a4fb88) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '0be3079b26831fb84ccc077d25bf3723') in 0.0204145 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a1feebb95822b3fdc7ce25cfc0fcf515 DependenciesID=199db8222d16347f8afe8be1a982f945 StaticDependenciesID=a0c1d1d7a870020c7a4d024950d4a2e5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Double/button_square_depth_line.png
+  importAddress: Guid(583d6a5b844ef234e869f1b6f5e29c3f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Double/button_square_depth_line.png using Guid(583d6a5b844ef234e869f1b6f5e29c3f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7f1f76b8a0ca96b7eb3cf82f33143f21') in 0.0289192 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8f60f8531ec9ab074eef1068bd0c2e34 DependenciesID=6f7f10b3758166f7dadb9168a8a68e10 StaticDependenciesID=fe596cd20dfe7af54ca5fa51e634c50d 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000018 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Double/button_square_border.png
+  importAddress: Guid(4b14605c2ef4c774fa864d9994ff9663) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Double/button_square_border.png using Guid(4b14605c2ef4c774fa864d9994ff9663) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c48ca497ce1079873989aa693f4969b1') in 0.0247266 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6984a0a3be6842074f612f34e46584aa DependenciesID=660617eb97e829ba2bf19e7dd5cbe780 StaticDependenciesID=ffdf5fa8fa17fff13800be4dfdbab947 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Double/button_square_gloss.png
+  importAddress: Guid(5d469a8e907f5034aa78d4aba819aa9d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Double/button_square_gloss.png using Guid(5d469a8e907f5034aa78d4aba819aa9d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '7b414db3c9217ff3c305aad546b8f3ec') in 0.0258518 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ce313a9de0970062778721941fd5137e DependenciesID=613ed73baf1f1fa3bd7af1534005c2ca StaticDependenciesID=67e4356bf987dbfc474f8b096971c1c3 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Default/arrow_decorative_e_small.png
+  importAddress: Guid(6fd9b62ca21a4f54f88abc2b7c8554ba) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Default/arrow_decorative_e_small.png using Guid(6fd9b62ca21a4f54f88abc2b7c8554ba) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e1736786c92cb061c1365414749146af') in 0.0275077 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6efe64c7c3a7cc5d9e87892947744a4b DependenciesID=900a71614e2a77038b1fff887415f019 StaticDependenciesID=daf0768113fa4831648e212a892d381a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Double/icon_cross.png
+  importAddress: Guid(ce10d40ef39da2740995c29800da39be) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Double/icon_cross.png using Guid(ce10d40ef39da2740995c29800da39be) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a19aefafae6127fd4314f6398d4704c5') in 0.0297954 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6fe700776afa7d00fb03e544393696e7 DependenciesID=1b04a65d7b2756585dd4c340ce6eb5a5 StaticDependenciesID=72b84ba62ab03e5d64d1ee5a1d9f6929 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Double/star_outline_depth.png
+  importAddress: Guid(82f5aba8673b36f44a0a8b10cf4508af) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Double/star_outline_depth.png using Guid(82f5aba8673b36f44a0a8b10cf4508af) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '368ebf5b927475f4919ab8f709bc370e') in 0.0156174 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ed98dce931be93f44efcd7c29fc7bf62 DependenciesID=8c0252ee4e058e541033d08fb6c8db33 StaticDependenciesID=6962fe1a9ecca3a655359e786819451b 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Double/slide_vertical_color_section.png
+  importAddress: Guid(0c7bc1d413c636f4a9f6875b8901915c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Double/slide_vertical_color_section.png using Guid(0c7bc1d413c636f4a9f6875b8901915c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'e1c45cb44c41344df7623998321602b2') in 0.0580846 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f97c07429b33ed65b7dafb38f30c77e9 DependenciesID=ccacdfb2d6743b1ed94e1fa1dfb5d14e StaticDependenciesID=e0c71b16690c039358d44d2c41af1f16 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Double/slide_horizontal_grey_section.png
+  importAddress: Guid(1b0f6be596eaa6040a8d17f87daa7561) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Double/slide_horizontal_grey_section.png using Guid(1b0f6be596eaa6040a8d17f87daa7561) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd225ed4ae4fbd9bb74a98c02a5671b4d') in 0.0210798 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=12f390df8122ab706c9e788dceeb3b9c DependenciesID=e786029179742b4c6ef7ee8fb94fb5ff StaticDependenciesID=022015adbcf7481055c1f810aa855467 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Double/icon_outline_cross.png
+  importAddress: Guid(c508070d2617bc040adfa357c69172dd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Double/icon_outline_cross.png using Guid(c508070d2617bc040adfa357c69172dd) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '14b1ae67b13380c076f0481bf6b0abb1') in 0.0199569 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b50deabbca276790caa3f738725e04f2 DependenciesID=3dba26ab35bc4597480f50defc7d7b29 StaticDependenciesID=0f679769f306328a5925ae7b72cf29a5 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Default/icon_cross.png
+  importAddress: Guid(8fe497dd242de874c976bf347077eb25) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Yellow/Default/icon_cross.png using Guid(8fe497dd242de874c976bf347077eb25) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6179673cf836b48188d8aee87748a746') in 0.111256 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1f15c27a28fa3dfec2b511cfb02a8255 DependenciesID=09813c992b4d450ff9a95281b0b33bfe StaticDependenciesID=491a4cd7cbe8e1dc9390d2ad6167a3ee 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Double/arrow_basic_s.png
+  importAddress: Guid(e55bd295334f38a42a46a7f5924f1850) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Double/arrow_basic_s.png using Guid(e55bd295334f38a42a46a7f5924f1850) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'c1da41d21ec5a67b1e45eca098de0982') in 0.017772 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ecd2fa3f73f9ad11c9e949ece29f58da DependenciesID=b36dbb67310a91d23789236c3ad97995 StaticDependenciesID=3cf60c06839ff0b1e6bd3a0e652739d0 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Double/button_round_depth_gradient.png
+  importAddress: Guid(9324d8254c2c60247ba9599c722e9fd8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Double/button_round_depth_gradient.png using Guid(9324d8254c2c60247ba9599c722e9fd8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '6570aff08374860a38004ea0140f7a99') in 0.0441072 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=21204cc35c01a51028d0dde6fc5664fa DependenciesID=e687f9505746a82f2e50973ffd29a5c2 StaticDependenciesID=80b0d5775119f1aa17fc916df11ce18c 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Default/arrow_basic_w.png
+  importAddress: Guid(16f89ab3c31ca0c419e70ecb6dc00bd6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Default/arrow_basic_w.png using Guid(16f89ab3c31ca0c419e70ecb6dc00bd6) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '950d0990149c7d63cf4716705710e0a2') in 0.0930982 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=35d803d094b43a714cec27dca44ea0d4 DependenciesID=dc9d9936a1b510fdf41473943be5bba0 StaticDependenciesID=85cc3da2263501b46fd2066bf3ebed50 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Default/check_round_color.png
+  importAddress: Guid(624d80a12cb737c4c94fee84649105f3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Default/check_round_color.png using Guid(624d80a12cb737c4c94fee84649105f3) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '57ce33ffca97a4b6d939d8bdd1852701') in 0.0265924 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5c8482a022b64c171046fc0cc66a4921 DependenciesID=bf37637f1300e98dbfe5dabb2e9292c8 StaticDependenciesID=c3183b2c9b21977b7f9476cf910a2729 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Grey/arrow_decorative_e.svg
+  importAddress: Guid(1a0e986c1ebc1d442812686533460fba) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Grey/arrow_decorative_e.svg using Guid(1a0e986c1ebc1d442812686533460fba) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a593ccb6fdbb9721a80619aa4f6a1e17') in 0.0304722 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=61c699075ecda31d2a76b1a40b7c74a4 DependenciesID=f8be17f7cbbf3f5549aeed85c33b1035 StaticDependenciesID=8c955a901a04150d2cbdde435c511fd8 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Red/slide_horizontal_color_section_wide.svg
+  importAddress: Guid(e0bc0db7b1d35a6458c555c0de12f974) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/Vector/Red/slide_horizontal_color_section_wide.svg using Guid(e0bc0db7b1d35a6458c555c0de12f974) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'a1251e212edc997a0f2559b237812d82') in 0.0186787 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=31ec9bd4425bdb2fb6c921abbe9c33c0 DependenciesID=8ce9df5d9e35642b863141d6608b4025 StaticDependenciesID=d811c27c1dd98f88b4d9dd6a6cd38d6a 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Double/check_square_grey.png
+  importAddress: Guid(327d6a214f9cbca4f8d193972588a23d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Red/Double/check_square_grey.png using Guid(327d6a214f9cbca4f8d193972588a23d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: '62daaf75ebe658deb507f8e3c0f87349') in 0.0698162 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b6d637ef42040aadab70790dafb8ab39 DependenciesID=c85ea7cd0886847578cc96e3f3121fbd StaticDependenciesID=eed177696a3b26453bcef6e974dd2ca1 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Default/arrow_decorative_n.png
+  importAddress: Guid(fc05876ca9429694899243c4e2eec896) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Green/Default/arrow_decorative_n.png using Guid(fc05876ca9429694899243c4e2eec896) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'cf02aee6692e9e3477fef50fcaf67786') in 0.0203505 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=676af475fdad6ad0ab905e634fbdab0b DependenciesID=7732df3649f806b07b0ec212aed249e5 StaticDependenciesID=a0fcc54ca54c74a8df8fca008cf568e3 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Double/arrow_decorative_w_small.png
+  importAddress: Guid(a11fe66bb7815cf4a98dec4e19ea5724) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Resorses/Pacages/kenney_ui-pack descomrimido/PNG/Blue/Double/arrow_decorative_w_small.png using Guid(a11fe66bb7815cf4a98dec4e19ea5724) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (Import Result ID: 'd9d4c98ab2f8c2b6a8ab4bd762b40c61') in 0.0185683 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3289c3a73f847042179856070c980b28 DependenciesID=afa735955e9b3dda69743e220a54dee6 StaticDependenciesID=297c428a81d0cf0ce0184584d32d95cc 
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
